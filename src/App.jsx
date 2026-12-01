@@ -12,6 +12,8 @@ function App() {
       <CourseCard />
       <Footer />
       <BookingForm />
+      <SectionIntro />
+      
     </div>
   );
 }
